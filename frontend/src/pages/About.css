@@ -1,0 +1,64 @@
+.about {
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  color: #333;
+  padding-top: 100px;
+}
+
+.about-intro,
+.about-mission,
+.about-trainers,
+.about-why {
+  margin-bottom: 50px;
+}
+
+.about-intro h1,
+.about-mission h2,
+.about-trainers h2,
+.about-why h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.about-intro p,
+.about-mission p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.trainer-card {
+  display: inline-block;
+  width: 250px;
+  margin: 20px;
+  text-align: center;
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.trainer-card h4 {
+  margin-top: 10px;
+  color: #003366;
+}
+
+.about-why ul {
+  list-style-type: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.about-why li {
+  margin: 10px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.about-why li::before {
+  content: "✔️";
+  position: absolute;
+  left: 0;
+}

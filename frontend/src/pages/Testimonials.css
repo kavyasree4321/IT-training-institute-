@@ -1,0 +1,82 @@
+/* Fullscreen container */
+.testimonials-page {
+  min-height: 100vh; /* Full viewport height */
+  width: 100%;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #f3f4f6, #ffffff);
+  font-family: "Segoe UI", sans-serif;
+  box-sizing: border-box;
+  padding-top: 100px;
+}
+
+/* Heading */
+.testimonials-page h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #2d2d2d;
+}
+
+/* Flex layout for cards */
+.testimonials-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual testimonial card */
+.testimonial-card {
+  width: 300px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Student image */
+.testimonial-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #6366f1;
+  margin-bottom: 15px;
+}
+
+/* Name */
+.testimonial-card h3 {
+  margin: 10px 0 4px;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Course name */
+.testimonial-card .course {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+/* Feedback text */
+.testimonial-card .feedback {
+  font-size: 15px;
+  font-style: italic;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive on small devices */
+@media (max-width: 768px) {
+  .testimonial-card {
+    width: 90%;
+  }
+}

@@ -1,0 +1,65 @@
+/* src/pages/AddCourse.css */
+
+.add-course-form {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px 40px;
+  background: #f9fafe;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.add-course-form h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.add-course-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.add-course-form input,
+.add-course-form select,
+.add-course-form textarea {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s ease;
+}
+
+.add-course-form input:focus,
+.add-course-form select:focus,
+.add-course-form textarea:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.add-course-form button {
+  padding: 12px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-course-form button:hover {
+  background-color: #4338ca;
+}
+
+.add-course-form {
+  padding-top: 100px; /* space for fixed navbar */
+  min-height: 100vh;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

@@ -1,0 +1,42 @@
+.admission-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.admission-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.admission-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admission-container input,
+.admission-container select,
+.admission-container textarea {
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.admission-container button {
+  background-color: #4f46e5;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admission-container button:hover {
+  background-color: #4338ca;
+}
